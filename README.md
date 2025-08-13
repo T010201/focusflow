@@ -1,24 +1,37 @@
+FocusFlow PWA
+Заголовок
+FocusFlow PWA – кроссплатформенное приложение для управления уведомлениями и повышения продуктивности.
 
-FocusFlow Ultimate - full upgrade with server push demo.
+Цель проекта
+Обеспечить контроль уведомлений пользователем.
+Поддержка кроссплатформенного доступа.
+Повышение концентрации и эффективности работы.
 
-Quick start (client):
-1. Open this folder in VS Code.
-2. Run `npm install` (in project root) to install client deps.
-3. Run `npm run dev` to start Vite dev server.
-4. Open http://localhost:5173/
+Функциональные возможности
+Управление уведомлениями (визуально и звуком).
+Автоматическая синхронизация между устройствами.
+Настройка параметров уведомлений под пользователя.
+Работа оффлайн через PWA.
+Простая установка и интеграция.
 
-Server (push) quick start:
-1. cd server
-2. npm install
-3. Generate VAPID keys: `npx web-push generate-vapid-keys --json > vapid.json`
-4. Start server: `node index.js`
-5. Server listens by default on http://localhost:4000
+Установка и запуск
+Склонировать репозиторий: git clone <ссылка>
 
-Client push flow:
-- Open client in browser. Allow notifications. Click Subscribe Push.
-- Subscribe sends subscription to server (/subscribe).
-- Use server /trigger to send push to all subscribers.
+Перейти в папку проекта: cd FocusFlow
 
-Notes:
-- For production, serve client over HTTPS and host server publicly. VAPID keys needed.
-- iOS Safari has limited support for web push; Android Chrome/Edge support push in PWA.
+Установить зависимости: npm install
+
+Запустить: npm run dev
+
+Открыть в браузере: http://localhost:4000
+
+Технологический стек
+React + Vite — модульная структура и быстрая загрузка.
+Service Worker — поддержка оффлайн и уведомлений.
+Web Push API — нативные уведомления.
+Node.js (опционально) — серверная обработка данных.
+
+Применение
+Студенты.
+Специалисты.
+Все, кто хочет повысить продуктивность и минимизировать отвлекающие факторы.
